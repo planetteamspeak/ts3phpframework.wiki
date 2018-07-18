@@ -32,6 +32,7 @@ $arr_ClientList = $ts3_VirtualServer->clientList();
 
 // kick all clients online with a single command
 $ts3_VirtualServer->clientKick($arr_ClientList, TeamSpeak3::KICK_SERVER, "evil kick XD");
+```
 
 ### 3. Print the Nicknames of connected Android Clients
 
