@@ -31,7 +31,7 @@ All options needs to be added like a GET variable:
 | nickname | This sets the ServerQuery nickname  | Spaces must be written as `\s`. |
 | no_query_clients | This excludes ServerQuery clients from all responses like `clientList()`. | - |
 | use_offline_as_virtual | When the server is stopped, you can add this flag to start it virtual in order to be able to access it. | - |
-| clients_before_channels | ? | - |
+| clients_before_channels | Sets the option to decide whether clients should be sorted before sub-channels to support the new TeamSpeak 3 Client display mode or not. | - |
 | server_id / server_uid / server_port / server_name | This defines to which server you would like to connect.  | - |
 | channel_id / channel_name | This defines, which channel you would like to edit after the connection is established.  | - |
 | client_id / client_uid / client_name | This defines, which client you would like to edit / poke or whatever after the connection is established.  | - |
@@ -46,6 +46,6 @@ The flag needs to be added at the end of the `$uri` and like an anker:
 | ------------- | ------------- |
 | no_query_clients  | This excludes ServerQuery clients from all responses like `clientList()`. |
 | use_offline_as_virtual  | When the server is stopped, you can add this flag to start it virtual in order to be able to access it. |
-| clients_before_channels | ? |
+| clients_before_channels | Sets the option to decide whether clients should be sorted before sub-channels to support the new TeamSpeak 3 Client display mode or not. |
 
 For further information, please refer to [Data Structures > Data Structures > TeamSpeak3 > factory](https://docs.planetteamspeak.com/ts3/php/framework/class_team_speak3.html#aa0f699eba7225b3a95a99f80b14e73b3).
