@@ -28,7 +28,8 @@ All options needs to be added like a GET variable:
 | ------------- | ------------- | ------------- |
 | timeout  | This defines the timeout in seconds. | The default is 10 seconds. If you have to high response time to your TeamSpeak, you may should increase this setting. |
 | blocking | This is used to register callbacks by events.  | The default is 1. See [Example #14: Create a Simple Bot waiting for Events](https://docs.planetteamspeak.com/ts3/php/framework/index.html#example14) |
-| nickname | This sets the ServerQuery nickname  | Spaces must be written as `\s`. |
+| ssh | This is used to connect via `SSH` instead of `telnet`.  | The default is 0. Please note, that your server needs to support SSH. |
+| nickname | This sets the ServerQuery nickname  | Spaces must be written as `%20`. |
 | no_query_clients | This excludes ServerQuery clients from all responses like `clientList()`. | - |
 | use_offline_as_virtual | When the server is stopped, you can add this flag to start it virtual in order to be able to access it. | - |
 | clients_before_channels | Sets the option to decide whether clients should be sorted before sub-channels to support the new TeamSpeak 3 Client display mode or not. | - |
