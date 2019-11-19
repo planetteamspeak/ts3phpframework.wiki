@@ -38,4 +38,4 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ## Miscellaneous (All Changes)
 
-We also encourage you to view the changes in the `planetteamspeak/ts3phpframework` repository. We try to cover all of these changes here. You may wish to check the changes by your own to be 100 % sure. You can easily view the changes with the GitHub comparison tool and choose which updates are important to you: https://github.com/planetteamspeak/ts3phpframework/compare/master...eSports-Alliance:master
+We also encourage you to view the changes in the `planetteamspeak/ts3phpframework` repository. We try to cover all of these changes here. You may wish to check the changes by your own to be 100 % sure. You can easily view the changes with the GitHub comparison tool and choose which updates are important to you: https://github.com/planetteamspeak/ts3phpframework/compare/master...eSports-Alliance:master (TODO: Replace URL with latest V1 and V2 comparision URL)
