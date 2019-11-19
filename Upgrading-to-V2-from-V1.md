@@ -35,3 +35,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 ### Sub Category (eg. Standard Viewer or Customized Viewers) (TODO)
 
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+
+## Miscellaneous (All Changes)
+
+We also encourage you to view the changes in the `planetteamspeak/ts3phpframework` repository. We try to cover all of these changes here. You may wish to check the changes by your own to be 100 % sure. You can easily view the changes with the GitHub comparison tool and choose which updates are important to you: https://github.com/planetteamspeak/ts3phpframework/compare/master...eSports-Alliance:master
